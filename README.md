@@ -33,3 +33,9 @@ npm run build      # 打包到 dist/（相对路径，可直接静态部署）
 | 水迹 | 地面低频起伏决定水汇集的低洼处；域扭曲边缘；三种尺度、幂律尺寸、沿径向拉长的飞溅水珠；干涸水渍的咖啡环；水膜 = 清漆层（极低粗糙度 + 弯月面法线），潮湿处漫反射变暗 | `src/textures.js` |
 
 另外：可选的 WebAudio 合成嗡嗡声（控制面板 → 其它 → 嗡嗡声），音量随最近苍蝇的距离变化。
+
+## 发布到 GitHub Pages
+
+仓库已包含 `.github/workflows/deploy.yml`：
+1. 仓库 Settings → Pages → Build and deployment → Source 选 **GitHub Actions**；
+2. 推送到 `main`（或开发分支）即自动构建发布，地址为 `https://<用户名>.github.io/<仓库名>/`。
