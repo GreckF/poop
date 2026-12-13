@@ -1,0 +1,26 @@
+{
+  "name": "poop-showcase",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GreckF/tth.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GreckF/tth/issues"
+  },
+  "homepage": "https://github.com/GreckF/tth#readme",
+  "dependencies": {
+    "lil-gui": "^0.21.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  },
+  "type": "module",
+  "private": true
+}

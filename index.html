@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>程序化大便展台</title>
+  <meta name="claude:search" content="An interactive 3D scene built with Three.js showing a coiled poop on a pure white studio floor with wet puddle reflections. Viewers orbit and zoom the camera while flies buzz around and land, and a yellow-green stink plume rises through a top spotlight. Everything, including the 4K textures, is generated procedurally in the browser; similar to a product turntable or a WebGL tech demo." />
+  <style>
+    html, body { margin: 0; height: 100%; background: #fff; overflow: hidden; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    canvas { display: block; }
+    #loading { position: fixed; inset: 0; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; z-index: 10; transition: opacity .8s; color: #333; }
+    #loading.done { opacity: 0; pointer-events: none; }
+    #loading h1 { font-weight: 600; font-size: 22px; margin: 0; letter-spacing: .05em; }
+    #track { width: min(420px, 80vw); height: 4px; background: #eee; border-radius: 2px; overflow: hidden; }
+    #bar { height: 100%; width: 0; background: #6b4a2b; transition: width .15s; }
+    #label { font-size: 13px; color: #777; min-height: 1.2em; text-align: center; padding: 0 16px; }
+    #hud { position: fixed; left: 14px; bottom: 12px; font-size: 12px; color: #999; pointer-events: none; line-height: 1.6; }
+    #fps { color: #aaa; }
+  </style>
+</head>
+<body>
+  <div id="loading">
+    <h1>程序化大便展台</h1>
+    <div id="track"><div id="bar"></div></div>
+    <div id="label">初始化 WebGL…</div>
+  </div>
+  <div id="hud">拖拽旋转 · 滚轮缩放 · 右键平移<br /><span id="fps"></span></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
